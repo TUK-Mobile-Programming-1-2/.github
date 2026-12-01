@@ -9,6 +9,7 @@
 [![Backend](https://img.shields.io/badge/Backend-Spring%20Boot%203.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend)
 [![DB](https://img.shields.io/badge/DB-PostgreSQL%20%2B%20PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend)
 [![Web](https://img.shields.io/badge/Admin%20Web-React%2019%20%7C%20TS-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web)
+[![iOS](https://img.shields.io/badge/iOS-SwiftUI-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-ios)
 
 </div>
 
@@ -24,6 +25,7 @@
 ```mermaid
 flowchart LR
     App["Android 앱<br/>Kotlin · Compose"] -->|HTTPS| API
+    IOS["iOS 앱<br/>Swift · SwiftUI"] -->|HTTPS| API
     Admin["관리자 웹<br/>React · Vercel"] -->|HTTPS| API
     API["Spring Boot API<br/>Cloudtype"] --> DB[("PostgreSQL + PostGIS<br/>Supabase")]
     API --> ST["Supabase Storage<br/>사진·증빙"]
@@ -50,6 +52,7 @@ flowchart LR
 | 저장소 | 설명 | 기술 |
 | --- | --- | --- |
 | [dasi-siheung-android](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-android) | 이용자·공간 제공자 Android 앱 (멀티모듈 9개) | Kotlin, Compose, Hilt, Retrofit, Kakao Map SDK, FCM |
+| [dasi-siheung-ios](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-ios) | 이용자·공간 제공자 iOS 앱 (Android 화면 흐름 이식, 푸시 제외) | Swift, SwiftUI, MapKit |
 | [dasi-siheung-backend](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-backend) | REST API 서버 | Java 21, Spring Boot 3.5, PostgreSQL + PostGIS, Flyway, JWT |
 | [dasi-siheung-web](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-web) | 운영팀용 관리자 웹 | React 19, TypeScript, Vite, Vitest |
 | [dasi-siheung-docs](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-docs) · [infra](https://github.com/TUK-Mobile-Programming-1-2/dasi-siheung-infra) | 초기 인계 문서 보관 (기획 원본은 Notion, 디자인은 Figma) | Markdown |
@@ -58,7 +61,7 @@ flowchart LR
 
 | 구분 | 기술 |
 | --- | --- |
-| App | Kotlin, Jetpack Compose, Material 3, Hilt, Coroutines, Retrofit, Coil |
+| App | Kotlin, Jetpack Compose, Material 3, Hilt, Coroutines, Retrofit, Coil · iOS: Swift, SwiftUI, MapKit |
 | Backend · DB | Java 21, Spring Boot 3.5, Spring Security(JWT), JPA, PostgreSQL + PostGIS, Flyway |
 | Web | React 19, TypeScript, Vite, React Router, Vitest |
 | Infra | Supabase(DB·Storage), Cloudtype, Vercel, GitHub Actions |
